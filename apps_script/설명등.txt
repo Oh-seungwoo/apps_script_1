@@ -1,0 +1,1 @@
+VS studio code에 하단 터미널에서 +옆의 밑으로 눌러서 Git Bash를 눌러주고 clash push등을 해줘야함
